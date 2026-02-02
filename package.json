@@ -4,7 +4,7 @@
   "description": "Реализация алгоритмов и структур данных в js",
   "main": "none",
   "dependencies": {
-    "eslint": "5.16.0",
+    "eslint": "9.26.0",
     "eslint-config-airbnb-base": "14.0.0",
     "eslint-config-prettier": "6.10.0",
     "eslint-config-standard": "12.0.0",
